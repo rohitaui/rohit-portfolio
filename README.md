@@ -1,10 +1,11 @@
 # Rohit Patel — Portfolio
 
-Next.js portfolio project. Download `rohit-portfolio-source.zip` from this repository and extract it to work with the complete source tree.
+A Figma-faithful portfolio published with GitHub Pages.
 
-Run locally:
+## Deploy
+The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the site whenever changes are pushed to `main`.
 
-```bash
-npm install
-npm run dev
-```
+## Source design
+Figma: https://www.figma.com/design/AjMVZQnoMC6D5YwLtmL7KA/Rohit-Portfolio-New-nov-2026?node-id=6-1992
+
+The Projects, Visuals and Motion screens are direct exports of the original Figma frames.
