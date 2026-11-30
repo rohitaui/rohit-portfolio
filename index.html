@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f8f7">
+<meta name="description" content="Rohit Patel — Digital Product Designer. Product design, visual systems and motion.">
+<title>Rohit Patel — Digital Product Designer</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#f8f8f7;color:#20201f;font-family:"Geist Mono","SFMono-Regular",Consolas,monospace}.page{min-height:100vh;display:flex;justify-content:center;align-items:flex-start}.canvas{width:min(100%,1440px);position:relative;line-height:0}.screen{display:block;width:100%;height:auto}.tabs{position:absolute;left:33.8%;top:20.45%;width:13.2%;height:1.75%;display:flex;gap:1%}.tab{flex:1;min-width:0;border:0;background:transparent;padding:0;cursor:pointer}.tab:focus-visible,.resume:focus-visible{outline:2px solid #222;outline-offset:2px}.resume{position:absolute;left:62.3%;top:6.1%;width:4.2%;height:1.9%}@media(max-width:640px){.canvas{width:100%}}
+</style>
+</head>
+<body>
+<main class="page"><div class="canvas">
+<img id="screen" class="screen" src="https://www.figma.com/api/mcp/asset/e948e6e6-9268-492c-b30e-a67ba2cd3423.png" alt="Rohit Patel portfolio — Projects">
+<div class="tabs" role="tablist" aria-label="Portfolio sections">
+<button class="tab" role="tab" aria-label="Projects" aria-selected="true" data-screen="projects"></button>
+<button class="tab" role="tab" aria-label="Visuals" aria-selected="false" data-screen="visuals"></button>
+<button class="tab" role="tab" aria-label="Motion" aria-selected="false" data-screen="motion"></button>
+</div>
+<a class="resume" href="mailto:rohitpatel@gmail.com?subject=Resume%20request" aria-label="Request resume"></a>
+</div></main>
+<script>
+const screens={projects:{src:"https://www.figma.com/api/mcp/asset/e948e6e6-9268-492c-b30e-a67ba2cd3423.png",alt:"Rohit Patel portfolio — Projects"},visuals:{src:"https://www.figma.com/api/mcp/asset/288fb793-a156-4159-987d-97602856282d.png",alt:"Rohit Patel portfolio — Visuals"},motion:{src:"https://www.figma.com/api/mcp/asset/41b0cb17-1147-49c5-b90b-fcf8ba1377d7.png",alt:"Rohit Patel portfolio — Motion"}};
+document.querySelectorAll(".tab").forEach(tab=>tab.addEventListener("click",()=>{const item=screens[tab.dataset.screen];const image=document.querySelector("#screen");image.src=item.src;image.alt=item.alt;document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",String(t===tab)));}));
+</script>
+</body></html>
